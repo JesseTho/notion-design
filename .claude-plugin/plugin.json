@@ -1,0 +1,11 @@
+{
+  "name": "notion-design",
+  "description": "Craft-driven Notion workspace design. Applies interface-design philosophy to dashboards and knowledge bases — intent-first exploration, anti-default discipline, and signature elements, built and maintained via Notion MCP tools.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jesse"
+  },
+  "commands": "./.claude/commands",
+  "skills": "./.claude/skills",
+  "dependencies": ["Notion"]
+}
