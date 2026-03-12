@@ -1,3 +1,7 @@
+---
+title: Design Levers
+---
+
 # Design Levers
 
 Deep dives on each of the five levers that determine whether a Notion workspace has craft or just content.

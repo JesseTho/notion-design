@@ -1,4 +1,6 @@
 ---
+title: Workspace Patterns
+---
 
 # Workspace Patterns
 

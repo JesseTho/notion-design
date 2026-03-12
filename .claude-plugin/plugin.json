@@ -5,7 +5,6 @@
   "author": {
     "name": "Jesse"
   },
-  "commands": "./.claude/commands",
-  "skills": "./.claude/skills",
-  "dependencies": ["Notion"]
+  "commands": ".claude/commands",
+  "skills": ".claude/skills"
 }
