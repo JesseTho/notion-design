@@ -136,7 +136,7 @@ Run these against your output before presenting:
 
 **The swap test:** Could you swap the icons, covers, and structure for a standard Notion template and nobody would notice? The places where swapping wouldn't matter are the places you defaulted.
 
-**The signature test:** Can you point to one specific element — a schema choice, a view configuration, a navigation structure — that could only exist for THIS workspace? Not "the overall feel." An actual, locatable decision. A signature you can't locate doesn't exist.
+**The signature test:** Can you point to three or more specific elements — schema choices, view configurations, navigation structures — that could only exist for THIS workspace? Not "the overall feel." Actual, locatable decisions. A signature you can't locate doesn't exist.
 
 **The density test:** Does the information density match the stated intent? A workspace designed for quick daily check-ins should surface the right 5 things, not 40 database rows. A reference wiki should be navigable, not buried. Check that density serves the human you described in intent.
 
@@ -145,6 +145,14 @@ If any test fails, iterate before showing.
 ---
 
 # Workflow
+
+## If `.notion-design/system.md` Exists
+
+Read it before doing anything else. Decisions are already made. Apply them. Skip Phases 1-3 and go directly to Phase 5. If the user wants to change a decision, update system.md first, then build.
+
+## If No system.md
+
+Full workflow from scratch.
 
 ## Phase 1: Intent
 
